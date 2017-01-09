@@ -20,7 +20,7 @@ Documentations
  * [getValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#getvaluetype)
  * [setValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#setvaluetype-sec)
  * [saveValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#savevalueloc-type)
- * [run()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#runcurrenttime)
+ * [run()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#runcurrentunixtime-lightmode)
  * [isWorking()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isworking)
  * [enable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#enablevalue)
  * [isEnable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isenable)
