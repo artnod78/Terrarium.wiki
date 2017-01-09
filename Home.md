@@ -16,7 +16,7 @@ Documentations
  * [saveAll()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#saveallloc)
 
 * [**CyclicTimer**](https://github.com/artnod78/Terrarium/wiki/CyclicTimer)
- * [CyclicTimer()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#dailytimerio_pin-invertedrelay)
+ * [CyclicTimer()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#cyclictimerio_pin-invertedrelay)
  * [getValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#getvaluetype)
  * [setValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#setvaluetype-sec)
  * [saveValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#savevalueloc-type)
