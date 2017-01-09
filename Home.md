@@ -8,7 +8,7 @@ Documentations
  * [setValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-minute)
  * [setValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-hh-mm)
  * [saveValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#savevalueloc-type)
- * [run()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#runcurrentunixtime-lightmode)
+ * [run()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#runcurrenttime)
  * [isWorking()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#isworking)
  * [enable()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#enablevalue)
  * [isEnable()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#isenable)
