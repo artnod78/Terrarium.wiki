@@ -3,12 +3,12 @@ Contrôleur pour terrarium à base d'Arduino.
 Documentations
 ----------
 * [**DailyTimer**](https://github.com/artnod78/Terrarium/wiki/DailyTimer)
- * [DailyTimer()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#dailytimerio_pin-invertedrelay)
+ * [DailyTimer()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#cyclictimerio_pin-invertedrelay)
  * [getValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#getvaluetype)
  * [setValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-minute)
  * [setValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-hh-mm)
  * [saveValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#savevalueloc-type)
- * [run()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#runcurrenttime)
+ * [run()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#runcurrentunixtime-lightmode)
  * [isWorking()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#isworking)
  * [enable()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#enablevalue)
  * [isEnable()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#isenable)
