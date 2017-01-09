@@ -1,5 +1,3 @@
-DailyTimer
-===================
 Minuterie journalière avec chevauchement sur 2 jours.
   - **DailyTimer(IO_Pin, invertedRelay)** : Instancie l'objet DailyTimer.
 
