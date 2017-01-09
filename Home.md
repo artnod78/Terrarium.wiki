@@ -16,3 +16,13 @@ Documentations
  * [saveAll()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#saveallloc)
 
 * [**CyclicTimer**](https://github.com/artnod78/Terrarium/wiki/CyclicTimer)
+ * [CyclicTimer()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#dailytimerio_pin-invertedrelay)
+ * [getValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#getvaluetype)
+ * [setValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#setvaluetype-minute)
+ * [saveValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#savevalueloc-type)
+ * [run()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#runcurrenttime)
+ * [isWorking()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isworking)
+ * [enable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#enablevalue)
+ * [isEnable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isenable)
+ * [loadAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#loadallloc)
+ * [saveAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#saveallloc)
