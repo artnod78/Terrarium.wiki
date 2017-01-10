@@ -34,3 +34,5 @@
  * [isEnable()](https://github.com/artnod78/Terrarium/wiki/Thermostat#isenable)
  * [loadAll()](https://github.com/artnod78/Terrarium/wiki/Thermostat#loadall)
  * [saveAll()](https://github.com/artnod78/Terrarium/wiki/Thermostat#saveall)
+
+* [**ReadKey**](https://github.com/artnod78/Terrarium/wiki/ReadKey)
