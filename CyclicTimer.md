@@ -1,4 +1,15 @@
 Minuterie cyclique. Précision à la seconde.
+* [CyclicTimer()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#cyclictimerio_pin-ee_addr-invertedrelay)
+* [getValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#getvaluetype)
+* [setValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#setvaluetype-sec)
+* [saveValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#savevaluetype)
+* [run()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#runcurrentunixtime-lightmode)
+* [isWorking()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isworking)
+* [enable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#enablevalue)
+* [isEnable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isenable)
+* [loadAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#loadall)
+* [saveAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#saveall)
+
 -------------
 
 #### CyclicTimer(IO_Pin, ee_addr, invertedRelay)
