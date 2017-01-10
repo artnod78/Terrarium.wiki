@@ -3,7 +3,7 @@
  * [getValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#getvaluetype)
  * [setValue(min)](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-minute)
  * [setValue(HH,MM)](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-hh-mm)
- * [saveValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#savevalueloc-type)
+ * [saveValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#savevaluetype)
  * [run()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#runcurrenttime)
  * [isWorking()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#isworking)
  * [enable()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#enablevalue)
