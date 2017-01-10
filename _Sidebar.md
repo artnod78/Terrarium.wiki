@@ -20,5 +20,5 @@
  * [isWorking()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isworking)
  * [enable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#enablevalue)
  * [isEnable()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#isenable)
- * [loadAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#load)
- * [saveAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#save)
+ * [loadAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#loadall)
+ * [saveAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#saveall)
