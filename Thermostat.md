@@ -1,4 +1,14 @@
 Thermostat. Active ou désactive une broche en dehors de la plage définis. Peut être utilisé avec une plage de température ou de taux d'humidité. Configuration différente pour le jour et la nuit.
+* [Thermostat()](https://github.com/artnod78/Terrarium/wiki/Thermostat#thermostatio_pin-ee_addr-invertedrelay)
+* [getValue()](https://github.com/artnod78/Terrarium/wiki/Thermostat#getvaluetype)
+* [setValue()](https://github.com/artnod78/Terrarium/wiki/Thermostat#setvaluetype-value)
+* [saveValue()](https://github.com/artnod78/Terrarium/wiki/Thermostat#savevaluetype)
+* [run()](https://github.com/artnod78/Terrarium/wiki/Thermostat#runcurrentvalue-lightmode)
+* [isWorking()](https://github.com/artnod78/Terrarium/wiki/Thermostat#isworking)
+* [enable()](https://github.com/artnod78/Terrarium/wiki/Thermostat#enablevalue)
+* [isEnable()](https://github.com/artnod78/Terrarium/wiki/Thermostat#isenable)
+* [loadAll()](https://github.com/artnod78/Terrarium/wiki/Thermostat#loadall)
+* [saveAll()](https://github.com/artnod78/Terrarium/wiki/Thermostat#saveall)
 
 -------------
 
