@@ -1,5 +1,5 @@
 * [**DailyTimer**](https://github.com/artnod78/Terrarium/wiki/DailyTimer)
- * [DailyTimer()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#dailytimerio_pin-invertedrelay)
+ * [DailyTimer()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#dailytimerio_pin-ee_addr-invertedrelay)
  * [getValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#getvaluetype)
  * [setValue(min)](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-minute)
  * [setValue(HH,MM)](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-hh-mm)
