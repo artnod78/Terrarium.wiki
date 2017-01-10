@@ -2,18 +2,8 @@
 * **Classes**
  * [DailyTimer](https://github.com/artnod78/Terrarium/wiki/DailyTimer)
  * [CyclicTimer](https://github.com/artnod78/Terrarium/wiki/CyclicTimer)
+ * [**Thermostat**](https://github.com/artnod78/Terrarium/wiki/Thermostat)
 
- * [DailyTimer()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#dailytimerio_pin-ee_addr-invertedrelay)
- * [getValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#getvaluetype)
- * [setValue(min)](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-minute)
- * [setValue(HH,MM)](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-hh-mm)
- * [saveValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#savevaluetype)
- * [run()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#runcurrenttime)
- * [isWorking()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#isworking)
- * [enable()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#enablevalue)
- * [isEnable()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#isenable)
- * [loadAll()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#loadall)
- * [saveAll()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#saveall)
 
  * [CyclicTimer()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#cyclictimerio_pin-ee_addr-invertedrelay)
  * [getValue()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#getvaluetype)
@@ -26,7 +16,7 @@
  * [loadAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#loadall)
  * [saveAll()](https://github.com/artnod78/Terrarium/wiki/CyclicTimer#saveall)
 
-* [**Thermostat**](https://github.com/artnod78/Terrarium/wiki/Thermostat)
+
  * [Thermostat()](https://github.com/artnod78/Terrarium/wiki/Thermostat#thermostatio_pin-ee_addr-invertedrelay)
  * [getValue()](https://github.com/artnod78/Terrarium/wiki/Thermostat#getvaluetype)
  * [setValue()](https://github.com/artnod78/Terrarium/wiki/Thermostat#setvaluetype-value)
