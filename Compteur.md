@@ -50,7 +50,7 @@ Sélectionne ou désélectionne le menu.
  
 Paramètres	  | Type | Requis | Description
 ------------- | ---- | ------ | -----------
-value		  | bool | Oui	  | Nouvelle valeur.
+value		  | bool | Oui	  | Par défault égal `true`.
 
 
 -------------
