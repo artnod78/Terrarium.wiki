@@ -1,4 +1,4 @@
-Thermostat. Active ou désactive une broche en dehors de la plage définis. Peut être utilisé avec une plage de temperature ou de taux d'humidité. Configuration différente pour le jour et la nuit.
+Thermostat. Active ou désactive une broche en dehors de la plage définis. Peut être utilisé avec une plage de température ou de taux d'humidité. Configuration différente pour le jour et la nuit.
 
 -------------
 
@@ -19,7 +19,7 @@ Renvoie le paramètre souhaité sous la fourme d'un flottant.
 
 Paramètres | Type  | Requis | Description
 ---------- | ----- | ------ | -----------
-type	   | float | Oui	| Utiliser les constantes `THERMO_DAY_MIN` , `THERMO_DAY_MAX` , `THERMO_NIGHT_MIN` , `THERMO_NIGHT_MAX`.
+type	   | int   | Oui	| Utiliser les constantes `THERMO_DAY_MIN` , `THERMO_DAY_MAX` , `THERMO_NIGHT_MIN` , `THERMO_NIGHT_MAX`.
 
 
 -------------
