@@ -1,12 +1,13 @@
 Minuterie journalière avec chevauchement sur 2 jours
 -------------
 
-#### DailyTimer(IO_Pin, invertedRelay)
+#### DailyTimer(IO_Pin, ee_addr, invertedRelay)
  Instancie l'objet DailyTimer.
  
 Paramètres	  | Type | Requis | Description
 ------------- | ---- | ------ | -----------
 IO_Pin		  | int  | Oui	  | Numéro de la broche utilisé.
+ee_addr	      | int  | Non	  | Par défaut égal `0`. Position de début dans l'EEPROM. Occupe 5 octets.
 invertedRelay | bool | Non	  | Par défaut égal `false`. Inverse l'état de la broche utilisé si égal `true`.
 
 
@@ -45,12 +46,11 @@ MM	       | int  | Oui	   | Minute. Exemple pour *10:27* `MM = 27`
 
 -------------
 
-#### saveValue(loc, type)
+#### saveValue(type)
 Sauvegarde le paramètre dans l'EEPROM.
 
 Paramètres | Type | Requis | Description
 ---------- | ---- | ------ | -----------
-loc		   | int  | Oui	   | Position de l'objet dans la mémoire EEPROM.
 type	   | int  | Oui	   | Utiliser les constantes `TIMER_ON` , `TIMER_OFF` et `TIMER_ENABLE`.
 
 
@@ -88,22 +88,14 @@ Renvoie un booléen si le timer est actif ou non.
 
 -------------
 
-#### loadAll(loc)
+#### loadAll()
 Lis et remplace la configuration depuis l'EEPROM (5 octets).
-
-Paramètres | Type | Requis | Description
----------- | ---- | ------ | -----------
-loc		   | int  | Oui	   | Position de l'objet dans la mémoire EEPROM.
 
 
 -------------
 
-#### saveAll(loc)
+#### saveAll()
 Sauvegarde la configuration dans l'EEPROM (5 octets).
-
-Paramètres | Type | Requis | Description
----------- | ---- | ------ | -----------
-loc		   | int  | Oui	   | Position de l'objet dans la mémoire EEPROM.
 
 
 -------------
