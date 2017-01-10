@@ -1,4 +1,4 @@
-Minuterie journalière avec chevauchement sur 2 jours
+Minuterie journalière avec chevauchement sur 2 jours.
 * [DailyTimer()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#dailytimerio_pin-ee_addr-invertedrelay)
 * [getValue()](https://github.com/artnod78/Terrarium/wiki/DailyTimer#getvaluetype)
 * [setValue(min)](https://github.com/artnod78/Terrarium/wiki/DailyTimer#setvaluetype-minute)
