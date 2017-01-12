@@ -4,7 +4,7 @@ Documentations
 -------------
 
 * [DailyTimer](https://github.com/artnod78/Terrarium/blob/master/libraries/DailyTimer/README.md)
-* [CyclicTimer](https://github.com/artnod78/Terrarium/wiki/CyclicTimer)
+* [CyclicTimer](https://github.com/artnod78/Terrarium/blob/master/libraries/CyclicTimer/README.md)
 * [Thermostat](https://github.com/artnod78/Terrarium/wiki/Thermostat)
 * [ReadKey](https://github.com/artnod78/Terrarium/wiki/ReadKey)
 * [Compteur](https://github.com/artnod78/Terrarium/wiki/Compteur)
