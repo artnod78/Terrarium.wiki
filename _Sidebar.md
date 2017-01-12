@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/artnod78/Terrarium/wiki/)
 * **Classes**
- * [DailyTimer](https://github.com/artnod78/Terrarium/wiki/DailyTimer)
+ * [DailyTimer](https://github.com/artnod78/Terrarium/blob/master/libraries/DailyTimer/README.md)
  * [CyclicTimer](https://github.com/artnod78/Terrarium/wiki/CyclicTimer)
  * [Thermostat](https://github.com/artnod78/Terrarium/wiki/Thermostat)
  * [ReadKey](https://github.com/artnod78/Terrarium/wiki/ReadKey)
