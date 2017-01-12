@@ -7,6 +7,7 @@
  * [ReadKey](https://github.com/artnod78/Terrarium/blob/master/libraries/ReadKey/README.md)
  * [RetroLcd](https://github.com/artnod78/Terrarium/blob/master/libraries/RetroLcd/README.md)
  * [Compteur](https://github.com/artnod78/Terrarium/blob/master/libraries/Compteur/README.md)
+ * [CompteurBool](https://github.com/artnod78/Terrarium/blob/master/libraries/CompteurBool/README.md)
  * [CompteurDate](https://github.com/artnod78/Terrarium/wiki/CompteurDate)
  * [CompteurHeure](https://github.com/artnod78/Terrarium/wiki/CompteurHeure)
  * [CompteurSeconde](https://github.com/artnod78/Terrarium/wiki/CompteurSeconde)
