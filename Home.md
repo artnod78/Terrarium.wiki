@@ -21,8 +21,8 @@ Contrôleur pour terrarium à base d'Arduino
 -------------
 
 ## TODO List
-* Modifier le le reset. Ne réinitiliser et sauvegarder que les paramètres qui ont été modifié (différent de 0).
-* Créer un compteur pour la sasi de float.
+* Modifier le reset. Ne réinitialiser et sauvegarder que les paramètres qui ont été modifié (différent de 0).
+* Créer un compteur pour la saisi de float.
 * Compléter la documentation.
 
 -------------
