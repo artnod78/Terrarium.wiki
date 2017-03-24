@@ -1,6 +1,15 @@
 Terrarium
 ===================
 Contrôleur pour terrarium à base d'Arduino
+* IHM (lcd 16x2 et keypad 5 touches) 
+* Gestion retro eclairage (durée et instensité)
+* Horloge temps réel
+* Timer journalier
+* Timer cyclic
+* THermostat/Hygrostat
+* Alerte niveau d'eau (réservoir)
+* regulateur de vitesse (ventilateur)
+* Reset de la config
 
 -------------
 
@@ -26,11 +35,12 @@ Contrôleur pour terrarium à base d'Arduino
 -------------
 
 ### PATCH Note
-#### 2017/01/29 v0.4
-* Utiliser qu'un menu et un sous menu.
-* Modifier le le reset. Ne réinitiliser et sauvegarder que les paramètres qui ont été modifié.
+#### 2017/03/18 v0.4
+* Créer la librairies FanSpeed (menu, saisi...).
+* Utiliser qu'un compteur pour les sous menu.
+* Modifier le reset. Ne réinitiliser que les paramètres qui ont été modifié.
 * Créer un compteur pour la sasi de float.
-* Mise à jour doc existante.
+* Compléter la documentation.
 
 #### 2017/01/12 v0.3
 * Créer les menu pour la saisi du niveau d'eau critique dans le réservoir.
