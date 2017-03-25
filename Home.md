@@ -1,12 +1,13 @@
 Terrarium
 ===================
+![alt tag](https://raw.githubusercontent.com/artnod78/Terrarium/master/Images/schema/Arduino_UNO_R3_Pinout.png)
 Contrôleur pour terrarium à base d'Arduino
-* IHM (lcd 16x2 et keypad 5 touches) 
+* IHM: lcd 16x2 et keypad 5 touches
 * Gestion retro eclairage (durée et instensité)
 * Horloge temps réel
 * Timer journalier
 * Timer cyclic
-* THermostat/Hygrostat
+* Thermostat/Hygrostat
 * Alerte niveau d'eau (réservoir)
 * regulateur de vitesse (ventilateur)
 * Reset de la config
